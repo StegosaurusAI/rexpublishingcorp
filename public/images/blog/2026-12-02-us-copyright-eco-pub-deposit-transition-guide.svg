@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Prepare for the January 5 eCO transition</title>
+  <desc id="desc">A two-lane checklist: review unsent eCO drafts and confirm an acceptable, openable format for a .pub deposit source. It is a preparation checklist, not a registration-completion or legal-advice flow.</desc>
+  <rect width="1600" height="900" fill="#102438"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="90" y="105" fill="#a9decf" font-size="25" letter-spacing="4">REX PUBLISHING · RIGHTS OPERATIONS</text>
+    <text x="90" y="185" fill="#fff" font-size="56" font-weight="700">Prepare before the eCO transition</text>
+    <text x="90" y="245" fill="#d5dee8" font-size="30">January 5, 2027 · A checklist, not a filing or legal-advice flow</text>
+    <rect x="90" y="325" width="665" height="355" rx="22" fill="#f5f8fb"/>
+    <rect x="845" y="325" width="665" height="355" rx="22" fill="#f5f8fb"/>
+    <text x="130" y="395" fill="#173851" font-size="38" font-weight="700">1 · Unsent eCO draft</text>
+    <text x="885" y="395" fill="#173851" font-size="38" font-weight="700">2 · .pub deposit source</text>
+    <g fill="#29465d" font-size="29">
+      <text x="130" y="465">• Check the draft’s creation date</text>
+      <text x="130" y="520">• Decide: complete, abandon or record</text>
+      <text x="130" y="575">• Keep filing steps distinct</text>
+      <text x="130" y="630">  from a saved draft</text>
+      <text x="885" y="465">• Identify the source file</text>
+      <text x="885" y="520">• Check current Office instructions</text>
+      <text x="885" y="575">• Create an acceptable copy</text>
+      <text x="885" y="630">• Confirm the file opens</text>
+    </g>
+    <rect x="90" y="744" width="1420" height="76" rx="16" fill="#a9decf"/>
+    <text x="130" y="792" fill="#123047" font-size="31" font-weight="700">Conversion alone does not complete a registration. Verify the current requirements for the specific filing.</text>
+  </g>
+</svg>
