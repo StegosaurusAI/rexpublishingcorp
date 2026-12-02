@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Creative Europe 2027 literary works call project check</title>
+  <desc id="desc">A Rex Publishing checklist graphic showing the January 27, 2027 deadline at 17:00 CET and four project checks: eligible organisation, five or more literary works, publishing strategy, and distribution plan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="56" y="56" width="1488" height="788" rx="36" fill="#ffffff" stroke="#bae6fd" stroke-width="4"/>
+  <g font-family="Arial, sans-serif">
+    <text x="112" y="150" fill="#0f172a" font-size="48" font-weight="700">Creative Europe 2027: check the project shape</text>
+    <text x="112" y="204" fill="#475569" font-size="28">A practical first screen for an organisation-led literary-translation application</text>
+    <rect x="112" y="252" width="1320" height="112" rx="24" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <text x="156" y="300" fill="#1d4ed8" font-size="28" font-weight="700">Application deadline</text>
+    <text x="156" y="340" fill="#1e3a8a" font-size="38" font-weight="700">27 January 2027, 17:00 CET</text>
+    <text x="915" y="323" fill="#334155" font-size="26">Check the official portal documents before filing.</text>
+    <rect x="112" y="416" width="600" height="140" rx="24" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+    <text x="150" y="470" fill="#166534" font-size="29" font-weight="700">1. Eligible organisation</text>
+    <text x="150" y="516" fill="#334155" font-size="25">Book-sector applicant in an eligible country</text>
+    <rect x="888" y="416" width="544" height="140" rx="24" fill="#fefce8" stroke="#ca8a04" stroke-width="3"/>
+    <text x="926" y="470" fill="#854d0e" font-size="29" font-weight="700">2. Five or more works</text>
+    <text x="926" y="516" fill="#334155" font-size="25">Eligible literary works, not one title</text>
+    <rect x="112" y="612" width="600" height="140" rx="24" fill="#fdf4ff" stroke="#a21caf" stroke-width="3"/>
+    <text x="150" y="666" fill="#86198f" font-size="29" font-weight="700">3. Publishing strategy</text>
+    <text x="150" y="712" fill="#334155" font-size="25">A credible route from translation to readers</text>
+    <rect x="888" y="612" width="544" height="140" rx="24" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+    <text x="926" y="666" fill="#9a3412" font-size="29" font-weight="700">4. Distribution plan</text>
+    <text x="926" y="712" fill="#334155" font-size="25">Who will circulate the work, and how?</text>
+  </g>
+</svg>
