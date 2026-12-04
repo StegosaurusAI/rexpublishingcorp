@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Warsaw International Book Fair 2027 planning checklist</title>
+  <desc id="desc">A three-part checklist separates confirmed fair dates, rights-forum details still to verify, and the Frankfurt Book Fair collective-stand deadline.</desc>
+  <rect width="1600" height="900" fill="#f8fafc"/>
+  <rect x="70" y="60" width="1460" height="150" rx="28" fill="#102a43"/>
+  <text x="130" y="126" fill="#ffffff" font-family="Georgia, serif" font-size="50" font-weight="700">Warsaw International Book Fair 2027</text>
+  <text x="130" y="170" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="27">A rights-team planning checklist: confirmed dates, open questions, separate deadline</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="90" y="280" width="430" height="420" rx="24" fill="#e6fffb" stroke="#0f766e" stroke-width="4"/>
+    <circle cx="150" cy="345" r="30" fill="#0f766e"/><text x="141" y="355" fill="#ffffff" font-size="26" font-weight="700">1</text>
+    <text x="200" y="355" fill="#115e59" font-size="31" font-weight="700">Confirmed calendar</text>
+    <text x="135" y="430" fill="#334155" font-size="29" font-weight="700">20–23 May 2027</text>
+    <text x="135" y="480" fill="#334155" font-size="25">PGE Narodowy, Warsaw</text>
+    <text x="135" y="535" fill="#334155" font-size="22">Build your rights-material</text><text x="135" y="568" fill="#334155" font-size="22">and outreach timetable first.</text>
+    <rect x="585" y="280" width="430" height="420" rx="24" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+    <circle cx="645" cy="345" r="30" fill="#c2410c"/><text x="636" y="355" fill="#ffffff" font-size="26" font-weight="700">2</text>
+    <text x="695" y="355" fill="#9a3412" font-size="31" font-weight="700">Verify before acting</text>
+    <text x="630" y="430" fill="#334155" font-size="23">CEE Rights Forum appears</text><text x="630" y="463" fill="#334155" font-size="23">in the programme blocks.</text>
+    <text x="630" y="535" fill="#334155" font-size="22">No 2027 meeting, access,</text><text x="630" y="568" fill="#334155" font-size="22">or exhibitor terms assumed.</text>
+    <rect x="1080" y="280" width="430" height="420" rx="24" fill="#eff6ff" stroke="#1d4ed8" stroke-width="4"/>
+    <circle cx="1140" cy="345" r="30" fill="#1d4ed8"/><text x="1131" y="355" fill="#ffffff" font-size="26" font-weight="700">3</text>
+    <text x="1190" y="355" fill="#1e3a8a" font-size="31" font-weight="700">Separate pathway</text>
+    <text x="1125" y="430" fill="#334155" font-size="27" font-weight="700">1 February 2027</text>
+    <text x="1125" y="480" fill="#334155" font-size="22">Frankfurt Book Fair's Warsaw</text><text x="1125" y="513" fill="#334155" font-size="22">collective-stand deadline.</text>
+    <text x="1125" y="568" fill="#334155" font-size="20">Not the organiser's deadline</text><text x="1125" y="598" fill="#334155" font-size="20">and not universal fair access.</text>
+  </g>
+  <text x="90" y="800" fill="#64748b" font-family="Arial, sans-serif" font-size="23">Original Rex Publishing illustration. Confirm all edition-specific access and registration terms with the relevant organiser.</text>
+</svg>
