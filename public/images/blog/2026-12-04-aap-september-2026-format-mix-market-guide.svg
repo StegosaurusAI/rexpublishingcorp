@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">AAP-reported U.S. Trade publishing revenue changes through September 2026</title>
+  <desc id="desc">A Rex Publishing chart of AAP-reported January through September 2026 Trade revenue changes by format: digital audio up 12.9 percent, paperback up 12.2 percent, special bindings up 15.2 percent, hardback up 4.3 percent, ebook down 3.3 percent, and mass market down 54.5 percent.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5efe6"/><stop offset="1" stop-color="#dce7ef"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect x="88" y="76" width="1424" height="748" rx="34" fill="#fffdfa" stroke="#d6d3d1" stroke-width="2"/>
+  <text x="150" y="154" font-family="Georgia, 'Times New Roman', serif" font-size="48" fill="#1f2937">AAP Trade revenue by format: January–September 2026</text>
+  <text x="150" y="202" font-family="Arial, sans-serif" font-size="27" fill="#475569">Year-on-year change in publisher-reported U.S. consumer-book revenue</text>
+  <line x1="610" y1="274" x2="610" y2="704" stroke="#64748b" stroke-width="3"/>
+  <text x="574" y="250" font-family="Arial, sans-serif" font-size="22" fill="#475569">0%</text>
+  <g font-family="Arial, sans-serif" font-size="30" fill="#1f2937">
+    <text x="150" y="326">Special bindings</text><text x="150" y="394">Digital audio</text><text x="150" y="462">Paperback</text><text x="150" y="530">Hardback</text><text x="150" y="598">Ebook</text><text x="150" y="666">Mass market</text>
+  </g>
+  <g>
+    <rect x="610" y="292" width="380" height="40" rx="20" fill="#0f766e"/><text x="1012" y="323" font-family="Georgia, serif" font-size="31" fill="#115e59">+15.2%</text>
+    <rect x="610" y="360" width="323" height="40" rx="20" fill="#0f766e"/><text x="955" y="391" font-family="Georgia, serif" font-size="31" fill="#115e59">+12.9%</text>
+    <rect x="610" y="428" width="305" height="40" rx="20" fill="#0f766e"/><text x="937" y="459" font-family="Georgia, serif" font-size="31" fill="#115e59">+12.2%</text>
+    <rect x="610" y="496" width="108" height="40" rx="20" fill="#0f766e"/><text x="740" y="527" font-family="Georgia, serif" font-size="31" fill="#115e59">+4.3%</text>
+    <rect x="527" y="564" width="83" height="40" rx="20" fill="#b45309"/><text x="410" y="595" font-family="Georgia, serif" font-size="31" fill="#92400e">−3.3%</text>
+    <rect x="150" y="632" width="460" height="40" rx="20" fill="#b45309"/><text x="150" y="716" font-family="Georgia, serif" font-size="31" fill="#92400e">−54.5%</text>
+  </g>
+  <rect x="150" y="752" width="1300" height="42" rx="21" fill="#1f2937"/>
+  <text x="180" y="781" font-family="Arial, sans-serif" font-size="21" fill="#f8fafc">Source: Association of American Publishers, September 2026 StatShot. Participation and prior figures may change through restatements.</text>
+</svg>
