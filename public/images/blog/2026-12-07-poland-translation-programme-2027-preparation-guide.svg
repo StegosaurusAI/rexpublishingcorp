@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">©POLAND Translation Programme 2027 preparation workflow</title>
+  <desc id="desc">A Rex Publishing workflow diagram showing rights agreement, translator agreement, publication plan, distribution plan, then verification of the 2027 call.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f4efe4"/><stop offset="100%" stop-color="#dbe8e0"/></linearGradient></defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="72" y="72" width="1456" height="756" rx="36" fill="#fffaf1" stroke="#1f3b2f" stroke-width="4"/>
+  <text x="120" y="165" fill="#1f3b2f" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Rex Publishing</text>
+  <text x="120" y="245" fill="#7a1f1f" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">©POLAND 2027: prepare, then verify</text>
+  <text x="120" y="308" fill="#1f3b2f" font-family="Arial, Helvetica, sans-serif" font-size="32">The official page says the next call is due in February 2027.</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <rect x="120" y="390" width="240" height="180" rx="22" fill="#dce9ee" stroke="#22536a" stroke-width="3"/><text x="150" y="462" fill="#22536a" font-size="28">1. Rights</text><text x="150" y="506" fill="#22536a" font-size="28">agreement</text>
+    <path d="M385 480h75" stroke="#7a6120" stroke-width="10"/><path d="M452 462l32 18-32 18" fill="#7a6120"/>
+    <rect x="500" y="390" width="240" height="180" rx="22" fill="#efe7c9" stroke="#7a6120" stroke-width="3"/><text x="530" y="462" fill="#7a6120" font-size="28">2. Translator</text><text x="530" y="506" fill="#7a6120" font-size="28">agreement</text>
+    <path d="M765 480h75" stroke="#7a6120" stroke-width="10"/><path d="M832 462l32 18-32 18" fill="#7a6120"/>
+    <rect x="880" y="390" width="240" height="180" rx="22" fill="#dbe8e0" stroke="#1f3b2f" stroke-width="3"/><text x="910" y="462" fill="#1f3b2f" font-size="28">3. Publication</text><text x="910" y="506" fill="#1f3b2f" font-size="28">plan</text>
+    <path d="M1145 480h75" stroke="#7a6120" stroke-width="10"/><path d="M1212 462l32 18-32 18" fill="#7a6120"/>
+    <rect x="1260" y="390" width="220" height="180" rx="22" fill="#f2ddd3" stroke="#7a1f1f" stroke-width="3"/><text x="1288" y="462" fill="#7a1f1f" font-size="26">4. Distribution</text><text x="1288" y="506" fill="#7a1f1f" font-size="28">plan</text>
+  </g>
+  <rect x="360" y="650" width="880" height="100" rx="24" fill="#1f3b2f"/>
+  <text x="455" y="712" fill="#f9f4e8" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Then verify the official 2027 call and live form</text>
+  <text x="120" y="790" fill="#5a655f" font-family="Arial, Helvetica, sans-serif" font-size="22">Source: Polish Book Institute’s ©POLAND Translation Programme page, checked 7 December 2026</text>
+</svg>
