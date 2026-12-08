@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Selected U.S. Copyright Office fees taking effect January 5, 2027</title>
+  <desc id="desc">A comparison chart showing selected registration and recordation fees from the Copyright Office final rule.</desc>
+  <rect width="1200" height="675" fill="#f5f7fb"/>
+  <rect x="48" y="44" width="1104" height="94" rx="18" fill="#173b67"/>
+  <text x="84" y="86" fill="#ffffff" font-family="Arial, sans-serif" font-size="31" font-weight="700">U.S. Copyright Office: selected final fees</text>
+  <text x="84" y="117" fill="#dbeafe" font-family="Arial, sans-serif" font-size="19">Final rule published 18 Nov 2026  •  Fees effective 5 Jan 2027</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="48" y="168" width="340" height="448" rx="16" fill="#ffffff" stroke="#b8c7dc" stroke-width="2"/>
+    <rect x="430" y="168" width="340" height="448" rx="16" fill="#ffffff" stroke="#b8c7dc" stroke-width="2"/>
+    <rect x="812" y="168" width="340" height="448" rx="16" fill="#ffffff" stroke="#b8c7dc" stroke-width="2"/>
+    <text x="78" y="214" fill="#173b67" font-size="25" font-weight="700">Registration</text>
+    <text x="78" y="258" fill="#26374a" font-size="18">Eligible Single Application</text><text x="78" y="289" fill="#173b67" font-size="30" font-weight="700">$55</text>
+    <text x="78" y="344" fill="#26374a" font-size="18">Other electronic original-work filings</text><text x="78" y="375" fill="#173b67" font-size="30" font-weight="700">$85</text>
+    <text x="78" y="430" fill="#26374a" font-size="18">Paper original-work filings</text><text x="78" y="461" fill="#173b67" font-size="30" font-weight="700">$185</text>
+    <text x="460" y="214" fill="#173b67" font-size="25" font-weight="700">Group / correction</text>
+    <text x="460" y="258" fill="#26374a" font-size="18">Group unpublished works</text><text x="460" y="289" fill="#173b67" font-size="30" font-weight="700">$130</text>
+    <text x="460" y="344" fill="#26374a" font-size="18">Group short online literary works</text><text x="460" y="375" fill="#173b67" font-size="30" font-weight="700">$130</text>
+    <text x="460" y="430" fill="#26374a" font-size="18">Electronic supplementary registration</text><text x="460" y="461" fill="#173b67" font-size="30" font-weight="700">$85</text>
+    <text x="842" y="214" fill="#173b67" font-size="25" font-weight="700">Recordation</text>
+    <text x="842" y="258" fill="#26374a" font-size="18">Electronic base fee</text><text x="842" y="289" fill="#173b67" font-size="30" font-weight="700">$215</text>
+    <text x="842" y="344" fill="#26374a" font-size="18">Paper notice of termination</text><text x="842" y="375" fill="#173b67" font-size="30" font-weight="700">$275</text>
+    <text x="842" y="430" fill="#26374a" font-size="18">Other paper recordation</text><text x="842" y="461" fill="#173b67" font-size="30" font-weight="700">$350</text>
+    <text x="78" y="570" fill="#52677d" font-size="16">Fees are category-specific. Check eligibility and the final rule before filing.</text>
+    <text x="78" y="598" fill="#52677d" font-size="16">Source: U.S. Copyright Office final rule, 91 Fed. Reg. 74110 (Nov. 18, 2026).</text>
+  </g>
+</svg>
