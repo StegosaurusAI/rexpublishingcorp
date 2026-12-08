@@ -1,8 +1,8 @@
 ---
 title: 'London Book Fair 2027: use Japan’s Market Focus status to begin rights scouting, not to predict deals'
 description: 'Japan is The London Book Fair’s 2027 Market Focus. Here is a practical research workflow for rights teams before the March fair, without treating the designation as a guarantee of access or sales.'
-pubDate: '2026-12-08T16:10:00-05:00'
-updatedDate: '2026-12-08T16:10:00-05:00'
+pubDate: '2026-12-08T14:36:00-05:00'
+updatedDate: '2026-12-08T14:36:00-05:00'
 author: 'Rex Publishing'
 heroImage: '/images/blog/2026-07-28-london-book-fair-japan-market-focus-rights-scouting-guide.svg'
 contentType: article
