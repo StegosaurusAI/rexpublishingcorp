@@ -46,7 +46,7 @@ const { Content } = await article.render();
 
         {article.data.heroImage && (
           <figure>
-            <img src={article.data.heroImage} alt={article.data.title} class="mx-auto max-h-[450px] w-full object-cover" />
+            <img src={article.data.heroImage} alt={article.data.heroAlt ?? article.data.title} class="mx-auto max-h-[450px] w-full object-cover" />
           </figure>
         )}
 

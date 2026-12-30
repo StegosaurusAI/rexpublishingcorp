@@ -17,9 +17,9 @@ const posts = (await getPublishedEntries()).slice(0, 3);
             {post.data.heroImage && (
               <a href={getCanonicalPath(post)}>
                 <img
-                  class="mb-5 rounded-lg mx-auto h-[400px] w-full object-cover"
+                  class:list={['mb-5 rounded-lg mx-auto h-[400px] w-full', post.data.containHero ? 'object-contain bg-[#102b38]' : 'object-cover']}
                   src={post.data.heroImage}
-                  alt={post.data.description}
+                  alt={post.data.heroAlt ?? post.data.description}
                   loading="lazy"
                 />
               </a>
